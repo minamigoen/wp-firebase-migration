@@ -2,7 +2,7 @@
 
 一般社団法人 美波御塩 デジタル創生部
 
-[法人noteで背景を読む](https://note.com/373goen/n/n9933228b9bf7) ｜ [実践記事](https://goen.or.jp/digital/blog/migration/) ｜ [移行設計](DESIGN.md) ｜ [AI作業手順](AGENTS.md) ｜ [入力例](routes.csv)
+[実践記事](https://goen.or.jp/digital/blog/migration/) ｜ [移行設計](DESIGN.md) ｜ [AI作業手順](AGENTS.md) ｜ [入力例](routes.csv)
 
 最初の目標は、古いパス2件に対して公開先のHTMLが存在することを確かめ、Firebase Hosting用の転送規則を作ることです。Python 3.10以上の標準ライブラリだけで動きます。ログインやネット接続、クラウド契約は不要です。
 
