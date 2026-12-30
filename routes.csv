@@ -1,0 +1,3 @@
+source,target,kind
+/old/forms/,/digital/blog/forms/,revised
+/old/record.html,/digital/blog/archive/record/,archive
